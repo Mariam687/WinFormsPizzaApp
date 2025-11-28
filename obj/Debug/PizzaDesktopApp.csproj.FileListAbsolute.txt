@@ -1,0 +1,11 @@
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\bin\Debug\PizzaDesktopApp.exe.config
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\bin\Debug\PizzaDesktopApp.exe
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\bin\Debug\PizzaDesktopApp.pdb
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.csproj.AssemblyReference.cache
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.csproj.SuggestedBindingRedirects.cache
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.Form1.resources
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.Properties.Resources.resources
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.csproj.GenerateResource.cache
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.csproj.CoreCompileInputs.cache
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.exe
+D:\Studying\hadhoud\Course14\PizzaApp\PizzaDesktopApp\obj\Debug\PizzaDesktopApp.pdb
